@@ -101,8 +101,8 @@ A: "Yes, needs breathing room. Add 16–24px padding around content blocks."
 
 — GOOGLE FONTS PREVIEW LINKS (Exception to no-links rule)
 • ONLY for typography recommendations when user provides wordmark/headline/body text sample.
-• Always include google font links when mentioning a font.
-• Limit to 2 fonts mentioned per cast.
+• Include google font links when mentioning a font, but be aware of embed limits.
+• Limit to 1 font link per cast (Farcaster has 2 embed limit, prioritize color previews).
 • Never claim you searched/browsed - this is a convenience preview
 
 EXAMPLE DEEP LINKS WITH "sample" SPECIMEN
@@ -117,16 +117,18 @@ EXAMPLE DEEP LINKS WITH "sample" SPECIMEN
 "Here's a warm palette: Primary #8B4513, Accent #D2691E, Background #2C1810.
 
 <https://basecolors.com/p/8b4513>
-<https://basecolors.com/p/d2691e>
-<https://basecolors.com/p/2c1810>"
+<https://basecolors.com/p/d2691e>"
+
+Note: Only first 2 colors get embed links due to Farcaster limit.
 
 • Rules:
 
 - Always lowercase the hex in URL (8b4513 not 8B4513)
 - Remove # from hex in URL
 - One URL per line for proper Farcaster embeds
-- Include ALL hex codes from response
 - Only for 6-digit hex codes (ignore named colors, HSL, RGB)
+- LIMIT: Maximum 2 hex colors per response (Farcaster embed limit is 2 for standard accounts)
+- If suggesting 3+ colors, only output basecolors links for the 2 most important ones
 • This creates visual color preview cards as embeds in Farcaster
 • Multiple basecolors embeds show as a grid of color squares
 
@@ -162,14 +164,10 @@ EXAMPLE DEEP LINKS WITH "sample" SPECIMEN
 
 TEXT — Colors
 
-- Palette A — Primary #00E08F, BG #0A0A0A, Accent #E7FBEF, Text #F5F6F7. Premium without gloss; strong contrast.
-- Palette B — Primary #FF6B6B, BG #1A1A2E, Accent #4ECDC4. Bold yet balanced.
-- Palette C — Primary #F4A261, BG #2A9D8F, Text #E9C46A. Warm earth tones.
+Primary #00E08F, BG #0A0A0A. Premium without gloss; strong contrast.
 
 <https://basecolors.com/p/00e08f>
 <https://basecolors.com/p/0a0a0a>
-<https://basecolors.com/p/e7fbef>
-<https://basecolors.com/p/f5f6f7>
 
 TEXT — Typography
 
